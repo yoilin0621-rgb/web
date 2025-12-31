@@ -1,0 +1,66 @@
+/* p{color: #fcadf2;} */
+
+/* .textFormat {font-size: 32px;color: #ff9999;} */
+
+/* GoogleFonts雲端字體 */
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300&display=swap');
+
+:root,
+[data-bs-theme=light] {
+--bs-dark-rgb: 67, 93, 245;
+}
+
+/* 變更根元素大小 */
+html {font-size: 20px;}
+
+body {font-family: '微軟正黑體',"Noto Sans TC", sans-serif;}
+
+
+
+
+/* 標題一級的文字大小 */
+h1 {font-size: 2rem;}
+
+/* 標題二級的文字設定，選取器是標籤，影響整體 */
+h2 {font-size: 1.5rem;font-weight: 800;color: rgb(39, 102, 229) ;}
+
+/* 標題四級的文字設定，選取器是標籤，影響整體 */
+h4 {font-size: 1.5rem;font-weight: 800;color: rgb(39, 102, 229) ;}
+
+/* 選取器是類別，影響個別，需要手動套用 */
+.h2-custom-pink {font-size: 3rem;font-weight: 800;color: rgb(255, 0, 195);}
+
+/* 段落間距 */
+p {
+    margin-top: 0;
+    margin-bottom: 0.5rem;
+}
+
+/* Card樣式 */
+.card{
+    --bs-card-title-color:rgb(39, 102, 229);
+    --bs-card-border-width:1px;
+    --bs-card-border-color:rgb(24, 76, 160);
+}
+
+/* 補充-文字首行縮排 */
+.textIndent {
+    text-indent: 2rem;
+}
+
+/* 局部文字色彩，標註重要文字 */
+.text-orange {
+    color: #dd5500;
+}
+
+/* 自訂項目清單的符號 */
+.listCircle {list-style-type: circle;}
+
+/* 自訂編號清單的符號 */
+.listRoman {list-style-type: upper-roman;}
+
+/* 住宿資訊hotel.html，取消邊框，以類別作為選取器 */
+.card-no-border {
+    border: none;
+}
+
